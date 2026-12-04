@@ -27,16 +27,16 @@
 	},
 	"devDependencies": {
 		"@effected/plugin": "catalog:effected",
-		"@okfit/plugin": "^0.6.1",
-		"@savvy-web/silk": "^5.1.12",
-		"@types/node": "catalog:effected:build",
-		"@types/react": "catalog:effected:build",
-		"@types/react-dom": "catalog:effected:build",
-		"@vitest-agent/plugin": "^6.2.3",
-		"react": "catalog:effected:build",
-		"react-dom": "catalog:effected:build",
-		"tsx": "catalog:effected:build",
-		"typescript": "catalog:effected:build"
+		"@okfit/plugin": "catalog:okfit",
+		"@savvy-web/silk": "catalog:silk",
+		"@types/node": "catalog:effected",
+		"@types/react": "catalog:effected",
+		"@types/react-dom": "catalog:effected",
+		"@vitest-agent/plugin": "catalog:vitest-agent",
+		"react": "catalog:effected",
+		"react-dom": "catalog:effected",
+		"tsx": "catalog:effected",
+		"typescript": "catalog:effected"
 	},
 	"engines": {
 		"node": ">=24.0.0"
