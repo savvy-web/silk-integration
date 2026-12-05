@@ -21,7 +21,7 @@
 		"prepare": "husky",
 		"reset": "node lib/configs/hard-reset.ts",
 		"test": "vitest run",
-		"test:coverage": "vitest run",
+		"test:coverage": "vitest run --coverage",
 		"test:watch": "vitest --watch",
 		"typecheck": "turbo run types:check --log-prefix=none --log-order=grouped"
 	},
@@ -29,14 +29,7 @@
 		"@effected/plugin": "catalog:effected",
 		"@okfit/plugin": "catalog:okfit",
 		"@savvy-web/silk": "catalog:silk",
-		"@types/node": "catalog:effected",
-		"@types/react": "catalog:effected",
-		"@types/react-dom": "catalog:effected",
-		"@vitest-agent/plugin": "catalog:vitest-agent",
-		"react": "catalog:effected",
-		"react-dom": "catalog:effected",
-		"tsx": "catalog:effected",
-		"typescript": "catalog:effected"
+		"@vitest-agent/plugin": "catalog:vitest-agent"
 	},
 	"engines": {
 		"node": ">=24.0.0"
