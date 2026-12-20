@@ -1,5 +1,11 @@
 # @savvy-web/fixed-2
 
+## 3.1.1
+
+### Maintenance
+
+- Released in lockstep with `@savvy-web/fixed-1@3.1.1` (fixed version group).
+
 ## 3.1.0
 
 ### Dependencies
