@@ -4,4 +4,4 @@
 
 ## Maintenance
 
-* Re-release with no code change, to confirm keyless publishing to the Savvy Web registry on pnpr alpha.24
+* Published again with no code change, to confirm keyless publishing to the Savvy Web registry on pnpr alpha.24
