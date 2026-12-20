@@ -1,5 +1,15 @@
 # @savvy-web/fixed-1
 
+## 3.1.1
+
+### Maintenance
+
+- Published again with no code change, to confirm keyless publishing to the Savvy Web registry on pnpr alpha.24
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
 ## 3.1.0
 
 ### Other
