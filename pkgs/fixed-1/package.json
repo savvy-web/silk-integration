@@ -35,7 +35,8 @@
 			"github": true,
 			"savvy": {
 				"registry": "https://registry.savvyweb.systems/npm/~savvy/",
-				"from": "github"
+				"from": "github",
+				"provenance": true
 			}
 		}
 	}
