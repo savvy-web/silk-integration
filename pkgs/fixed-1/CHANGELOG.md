@@ -1,5 +1,17 @@
 # @savvy-web/fixed-1
 
+## 3.1.2
+
+### Maintenance
+
+- Published again with no code change, to confirm that releases to the Savvy Web registry carry provenance [#457][#457]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#457]: https://github.com/savvy-web/silk-integration/pull/457
+
 ## 3.1.1
 
 ### Maintenance
