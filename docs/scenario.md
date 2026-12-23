@@ -1,3 +1,3 @@
 # Scenario note
 
-Written by the Silk scenario runner.
+Reworded by the Silk scenario runner in its second commit.
