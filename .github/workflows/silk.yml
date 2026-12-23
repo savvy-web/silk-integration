@@ -1,6 +1,6 @@
 # Pull request checks, planned and reported by the Savvy Web bot. The bot builds a plan from the repository's recipe
 # and dispatches this workflow on the default branch with plan-id; savvy-web/silk fetches that plan, runs it and reports
-# each operation back to the bot, which posts the checks. Savvy Web, the bot's summary check, is the required one.
+# each operation back to the bot, which posts the checks. Savvy Web is the bot's summary check; no rule here requires it.
 #
 # Only inputs.plan-id is interpolated; operations read anything a contributor wrote (the pull request title) from the
 # plan's SILK_* variables, never from an expression.
