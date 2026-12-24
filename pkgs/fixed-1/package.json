@@ -5,7 +5,7 @@
 	"description": "First package in the fixed group",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/savvy-web/workflow-integration.git",
+		"url": "git+https://github.com/savvy-web/silk-integration.git",
 		"directory": "pkgs/fixed-1"
 	},
 	"license": "MIT",
@@ -32,11 +32,8 @@
 	"publishConfig": {
 		"access": "public",
 		"targets": {
-			"github": true,
 			"savvy": {
-				"registry": "https://registry.savvyweb.systems/npm/~savvy/",
-				"from": "github",
-				"provenance": true
+				"registry": "https://registry.savvyweb.systems/npm/~savvy/"
 			}
 		}
 	}
