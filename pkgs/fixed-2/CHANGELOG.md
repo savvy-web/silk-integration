@@ -1,5 +1,23 @@
 # @savvy-web/fixed-2
 
+## 3.1.5
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @savvy-web/dependency-package | dependency | updated | 3.1.2 | 3.1.3 |
+
+### Maintenance
+
+- A third release through the Savvy Web bot, from workflow files no tag has yet [#692][#692]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#692]: https://github.com/savvy-web/silk-integration/pull/692
+
 ## 3.1.4
 
 ### Dependencies
