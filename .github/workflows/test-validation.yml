@@ -1,4 +1,4 @@
-# Started by hand only.
+# Started by hand only, to validate the dev action.
 name: Test Validation (dev)
 
 on:
