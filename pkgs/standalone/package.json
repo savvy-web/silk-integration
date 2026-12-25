@@ -5,7 +5,7 @@
 	"description": "This package only depends on one internal package",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/savvy-web/workflow-integration.git",
+		"url": "git+https://github.com/savvy-web/silk-integration.git",
 		"directory": "pkgs/standalone"
 	},
 	"license": "MIT",
@@ -35,11 +35,8 @@
 	"publishConfig": {
 		"access": "public",
 		"targets": {
-			"github": true,
 			"savvy": {
-				"registry": "https://registry.savvyweb.systems/npm/~savvy/",
-				"from": "github",
-				"releases": "prerelease"
+				"registry": "https://registry.savvyweb.systems/npm/~savvy/"
 			}
 		}
 	}

@@ -5,7 +5,7 @@
 	"description": "This package is not liked to anything else",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/savvy-web/workflow-integration.git",
+		"url": "git+https://github.com/savvy-web/silk-integration.git",
 		"directory": "pkgs/orphan"
 	},
 	"license": "MIT",
@@ -32,10 +32,8 @@
 	"publishConfig": {
 		"access": "public",
 		"targets": {
-			"github": true,
 			"savvy": {
-				"registry": "https://registry.savvyweb.systems/npm/~savvy/",
-				"from": "github"
+				"registry": "https://registry.savvyweb.systems/npm/~savvy/"
 			}
 		}
 	}
