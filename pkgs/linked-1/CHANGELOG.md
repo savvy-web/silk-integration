@@ -1,5 +1,17 @@
 # @savvy-web/linked-1
 
+## 6.1.2
+
+### Maintenance
+
+- A second release through the Savvy Web bot, to try its tags being refused [#689][#689]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#689]: https://github.com/savvy-web/silk-integration/pull/689
+
 ## 6.1.1
 
 ### Maintenance
