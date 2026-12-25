@@ -1,5 +1,17 @@
 # @savvy-web/linked-1
 
+## 6.1.1
+
+### Maintenance
+
+- Published to the Savvy Web registry by the Savvy Web bot [#675][#675]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#675]: https://github.com/savvy-web/silk-integration/pull/675
+
 ## 6.1.0
 
 ### Other
